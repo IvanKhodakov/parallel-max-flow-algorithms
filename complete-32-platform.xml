@@ -1,0 +1,2060 @@
+
+<?xml version='1.0'?>
+<!DOCTYPE platform SYSTEM "https://simgrid.org/simgrid.dtd">
+<platform version="4.1">
+
+<config>
+	<prop id="smpi/host-speed" value="100Gf"></prop>
+</config>
+
+<zone id="AS0" routing="Dijkstra">
+	<host id="host-0.simgrid.org" speed="100Gf"/>
+	<host id="host-1.simgrid.org" speed="100Gf"/>
+	<host id="host-2.simgrid.org" speed="100Gf"/>
+	<host id="host-3.simgrid.org" speed="100Gf"/>
+	<host id="host-4.simgrid.org" speed="100Gf"/>
+	<host id="host-5.simgrid.org" speed="100Gf"/>
+	<host id="host-6.simgrid.org" speed="100Gf"/>
+	<host id="host-7.simgrid.org" speed="100Gf"/>
+	<host id="host-8.simgrid.org" speed="100Gf"/>
+	<host id="host-9.simgrid.org" speed="100Gf"/>
+	<host id="host-10.simgrid.org" speed="100Gf"/>
+	<host id="host-11.simgrid.org" speed="100Gf"/>
+	<host id="host-12.simgrid.org" speed="100Gf"/>
+	<host id="host-13.simgrid.org" speed="100Gf"/>
+	<host id="host-14.simgrid.org" speed="100Gf"/>
+	<host id="host-15.simgrid.org" speed="100Gf"/>
+	<host id="host-16.simgrid.org" speed="100Gf"/>
+	<host id="host-17.simgrid.org" speed="100Gf"/>
+	<host id="host-18.simgrid.org" speed="100Gf"/>
+	<host id="host-19.simgrid.org" speed="100Gf"/>
+	<host id="host-20.simgrid.org" speed="100Gf"/>
+	<host id="host-21.simgrid.org" speed="100Gf"/>
+	<host id="host-22.simgrid.org" speed="100Gf"/>
+	<host id="host-23.simgrid.org" speed="100Gf"/>
+	<host id="host-24.simgrid.org" speed="100Gf"/>
+	<host id="host-25.simgrid.org" speed="100Gf"/>
+	<host id="host-26.simgrid.org" speed="100Gf"/>
+	<host id="host-27.simgrid.org" speed="100Gf"/>
+	<host id="host-28.simgrid.org" speed="100Gf"/>
+	<host id="host-29.simgrid.org" speed="100Gf"/>
+	<host id="host-30.simgrid.org" speed="100Gf"/>
+	<host id="host-31.simgrid.org" speed="100Gf"/>
+	<link id="link-0" latency="0us" bandwidth="1000.0Gbps"/>
+	<link id="link-1" latency="0us" bandwidth="1000.0Gbps"/>
+	<link id="link-2" latency="0us" bandwidth="1000.0Gbps"/>
+	<link id="link-3" latency="0us" bandwidth="1000.0Gbps"/>
+	<link id="link-4" latency="0us" bandwidth="1000.0Gbps"/>
+	<link id="link-5" latency="0us" bandwidth="1000.0Gbps"/>
+	<link id="link-6" latency="0us" bandwidth="1000.0Gbps"/>
+	<link id="link-7" latency="0us" bandwidth="1000.0Gbps"/>
+	<link id="link-8" latency="0us" bandwidth="1000.0Gbps"/>
+	<link id="link-9" latency="0us" bandwidth="1000.0Gbps"/>
+	<link id="link-10" latency="0us" bandwidth="1000.0Gbps"/>
+	<link id="link-11" latency="0us" bandwidth="1000.0Gbps"/>
+	<link id="link-12" latency="0us" bandwidth="1000.0Gbps"/>
+	<link id="link-13" latency="0us" bandwidth="1000.0Gbps"/>
+	<link id="link-14" latency="0us" bandwidth="1000.0Gbps"/>
+	<link id="link-15" latency="0us" bandwidth="1000.0Gbps"/>
+	<link id="link-16" latency="0us" bandwidth="1000.0Gbps"/>
+	<link id="link-17" latency="0us" bandwidth="1000.0Gbps"/>
+	<link id="link-18" latency="0us" bandwidth="1000.0Gbps"/>
+	<link id="link-19" latency="0us" bandwidth="1000.0Gbps"/>
+	<link id="link-20" latency="0us" bandwidth="1000.0Gbps"/>
+	<link id="link-21" latency="0us" bandwidth="1000.0Gbps"/>
+	<link id="link-22" latency="0us" bandwidth="1000.0Gbps"/>
+	<link id="link-23" latency="0us" bandwidth="1000.0Gbps"/>
+	<link id="link-24" latency="0us" bandwidth="1000.0Gbps"/>
+	<link id="link-25" latency="0us" bandwidth="1000.0Gbps"/>
+	<link id="link-26" latency="0us" bandwidth="1000.0Gbps"/>
+	<link id="link-27" latency="0us" bandwidth="1000.0Gbps"/>
+	<link id="link-28" latency="0us" bandwidth="1000.0Gbps"/>
+	<link id="link-29" latency="0us" bandwidth="1000.0Gbps"/>
+	<link id="link-30" latency="0us" bandwidth="1000.0Gbps"/>
+	<link id="link-31" latency="0us" bandwidth="1000.0Gbps"/>
+	<route src="host-0.simgrid.org" dst="host-1.simgrid.org">
+		<link_ctn id="link-0"/>
+		<link_ctn id="link-1"/>
+	</route>
+	<route src="host-0.simgrid.org" dst="host-2.simgrid.org">
+		<link_ctn id="link-0"/>
+		<link_ctn id="link-2"/>
+	</route>
+	<route src="host-0.simgrid.org" dst="host-3.simgrid.org">
+		<link_ctn id="link-0"/>
+		<link_ctn id="link-3"/>
+	</route>
+	<route src="host-0.simgrid.org" dst="host-4.simgrid.org">
+		<link_ctn id="link-0"/>
+		<link_ctn id="link-4"/>
+	</route>
+	<route src="host-0.simgrid.org" dst="host-5.simgrid.org">
+		<link_ctn id="link-0"/>
+		<link_ctn id="link-5"/>
+	</route>
+	<route src="host-0.simgrid.org" dst="host-6.simgrid.org">
+		<link_ctn id="link-0"/>
+		<link_ctn id="link-6"/>
+	</route>
+	<route src="host-0.simgrid.org" dst="host-7.simgrid.org">
+		<link_ctn id="link-0"/>
+		<link_ctn id="link-7"/>
+	</route>
+	<route src="host-0.simgrid.org" dst="host-8.simgrid.org">
+		<link_ctn id="link-0"/>
+		<link_ctn id="link-8"/>
+	</route>
+	<route src="host-0.simgrid.org" dst="host-9.simgrid.org">
+		<link_ctn id="link-0"/>
+		<link_ctn id="link-9"/>
+	</route>
+	<route src="host-0.simgrid.org" dst="host-10.simgrid.org">
+		<link_ctn id="link-0"/>
+		<link_ctn id="link-10"/>
+	</route>
+	<route src="host-0.simgrid.org" dst="host-11.simgrid.org">
+		<link_ctn id="link-0"/>
+		<link_ctn id="link-11"/>
+	</route>
+	<route src="host-0.simgrid.org" dst="host-12.simgrid.org">
+		<link_ctn id="link-0"/>
+		<link_ctn id="link-12"/>
+	</route>
+	<route src="host-0.simgrid.org" dst="host-13.simgrid.org">
+		<link_ctn id="link-0"/>
+		<link_ctn id="link-13"/>
+	</route>
+	<route src="host-0.simgrid.org" dst="host-14.simgrid.org">
+		<link_ctn id="link-0"/>
+		<link_ctn id="link-14"/>
+	</route>
+	<route src="host-0.simgrid.org" dst="host-15.simgrid.org">
+		<link_ctn id="link-0"/>
+		<link_ctn id="link-15"/>
+	</route>
+	<route src="host-0.simgrid.org" dst="host-16.simgrid.org">
+		<link_ctn id="link-0"/>
+		<link_ctn id="link-16"/>
+	</route>
+	<route src="host-0.simgrid.org" dst="host-17.simgrid.org">
+		<link_ctn id="link-0"/>
+		<link_ctn id="link-17"/>
+	</route>
+	<route src="host-0.simgrid.org" dst="host-18.simgrid.org">
+		<link_ctn id="link-0"/>
+		<link_ctn id="link-18"/>
+	</route>
+	<route src="host-0.simgrid.org" dst="host-19.simgrid.org">
+		<link_ctn id="link-0"/>
+		<link_ctn id="link-19"/>
+	</route>
+	<route src="host-0.simgrid.org" dst="host-20.simgrid.org">
+		<link_ctn id="link-0"/>
+		<link_ctn id="link-20"/>
+	</route>
+	<route src="host-0.simgrid.org" dst="host-21.simgrid.org">
+		<link_ctn id="link-0"/>
+		<link_ctn id="link-21"/>
+	</route>
+	<route src="host-0.simgrid.org" dst="host-22.simgrid.org">
+		<link_ctn id="link-0"/>
+		<link_ctn id="link-22"/>
+	</route>
+	<route src="host-0.simgrid.org" dst="host-23.simgrid.org">
+		<link_ctn id="link-0"/>
+		<link_ctn id="link-23"/>
+	</route>
+	<route src="host-0.simgrid.org" dst="host-24.simgrid.org">
+		<link_ctn id="link-0"/>
+		<link_ctn id="link-24"/>
+	</route>
+	<route src="host-0.simgrid.org" dst="host-25.simgrid.org">
+		<link_ctn id="link-0"/>
+		<link_ctn id="link-25"/>
+	</route>
+	<route src="host-0.simgrid.org" dst="host-26.simgrid.org">
+		<link_ctn id="link-0"/>
+		<link_ctn id="link-26"/>
+	</route>
+	<route src="host-0.simgrid.org" dst="host-27.simgrid.org">
+		<link_ctn id="link-0"/>
+		<link_ctn id="link-27"/>
+	</route>
+	<route src="host-0.simgrid.org" dst="host-28.simgrid.org">
+		<link_ctn id="link-0"/>
+		<link_ctn id="link-28"/>
+	</route>
+	<route src="host-0.simgrid.org" dst="host-29.simgrid.org">
+		<link_ctn id="link-0"/>
+		<link_ctn id="link-29"/>
+	</route>
+	<route src="host-0.simgrid.org" dst="host-30.simgrid.org">
+		<link_ctn id="link-0"/>
+		<link_ctn id="link-30"/>
+	</route>
+	<route src="host-0.simgrid.org" dst="host-31.simgrid.org">
+		<link_ctn id="link-0"/>
+		<link_ctn id="link-31"/>
+	</route>
+	<route src="host-1.simgrid.org" dst="host-2.simgrid.org">
+		<link_ctn id="link-1"/>
+		<link_ctn id="link-2"/>
+	</route>
+	<route src="host-1.simgrid.org" dst="host-3.simgrid.org">
+		<link_ctn id="link-1"/>
+		<link_ctn id="link-3"/>
+	</route>
+	<route src="host-1.simgrid.org" dst="host-4.simgrid.org">
+		<link_ctn id="link-1"/>
+		<link_ctn id="link-4"/>
+	</route>
+	<route src="host-1.simgrid.org" dst="host-5.simgrid.org">
+		<link_ctn id="link-1"/>
+		<link_ctn id="link-5"/>
+	</route>
+	<route src="host-1.simgrid.org" dst="host-6.simgrid.org">
+		<link_ctn id="link-1"/>
+		<link_ctn id="link-6"/>
+	</route>
+	<route src="host-1.simgrid.org" dst="host-7.simgrid.org">
+		<link_ctn id="link-1"/>
+		<link_ctn id="link-7"/>
+	</route>
+	<route src="host-1.simgrid.org" dst="host-8.simgrid.org">
+		<link_ctn id="link-1"/>
+		<link_ctn id="link-8"/>
+	</route>
+	<route src="host-1.simgrid.org" dst="host-9.simgrid.org">
+		<link_ctn id="link-1"/>
+		<link_ctn id="link-9"/>
+	</route>
+	<route src="host-1.simgrid.org" dst="host-10.simgrid.org">
+		<link_ctn id="link-1"/>
+		<link_ctn id="link-10"/>
+	</route>
+	<route src="host-1.simgrid.org" dst="host-11.simgrid.org">
+		<link_ctn id="link-1"/>
+		<link_ctn id="link-11"/>
+	</route>
+	<route src="host-1.simgrid.org" dst="host-12.simgrid.org">
+		<link_ctn id="link-1"/>
+		<link_ctn id="link-12"/>
+	</route>
+	<route src="host-1.simgrid.org" dst="host-13.simgrid.org">
+		<link_ctn id="link-1"/>
+		<link_ctn id="link-13"/>
+	</route>
+	<route src="host-1.simgrid.org" dst="host-14.simgrid.org">
+		<link_ctn id="link-1"/>
+		<link_ctn id="link-14"/>
+	</route>
+	<route src="host-1.simgrid.org" dst="host-15.simgrid.org">
+		<link_ctn id="link-1"/>
+		<link_ctn id="link-15"/>
+	</route>
+	<route src="host-1.simgrid.org" dst="host-16.simgrid.org">
+		<link_ctn id="link-1"/>
+		<link_ctn id="link-16"/>
+	</route>
+	<route src="host-1.simgrid.org" dst="host-17.simgrid.org">
+		<link_ctn id="link-1"/>
+		<link_ctn id="link-17"/>
+	</route>
+	<route src="host-1.simgrid.org" dst="host-18.simgrid.org">
+		<link_ctn id="link-1"/>
+		<link_ctn id="link-18"/>
+	</route>
+	<route src="host-1.simgrid.org" dst="host-19.simgrid.org">
+		<link_ctn id="link-1"/>
+		<link_ctn id="link-19"/>
+	</route>
+	<route src="host-1.simgrid.org" dst="host-20.simgrid.org">
+		<link_ctn id="link-1"/>
+		<link_ctn id="link-20"/>
+	</route>
+	<route src="host-1.simgrid.org" dst="host-21.simgrid.org">
+		<link_ctn id="link-1"/>
+		<link_ctn id="link-21"/>
+	</route>
+	<route src="host-1.simgrid.org" dst="host-22.simgrid.org">
+		<link_ctn id="link-1"/>
+		<link_ctn id="link-22"/>
+	</route>
+	<route src="host-1.simgrid.org" dst="host-23.simgrid.org">
+		<link_ctn id="link-1"/>
+		<link_ctn id="link-23"/>
+	</route>
+	<route src="host-1.simgrid.org" dst="host-24.simgrid.org">
+		<link_ctn id="link-1"/>
+		<link_ctn id="link-24"/>
+	</route>
+	<route src="host-1.simgrid.org" dst="host-25.simgrid.org">
+		<link_ctn id="link-1"/>
+		<link_ctn id="link-25"/>
+	</route>
+	<route src="host-1.simgrid.org" dst="host-26.simgrid.org">
+		<link_ctn id="link-1"/>
+		<link_ctn id="link-26"/>
+	</route>
+	<route src="host-1.simgrid.org" dst="host-27.simgrid.org">
+		<link_ctn id="link-1"/>
+		<link_ctn id="link-27"/>
+	</route>
+	<route src="host-1.simgrid.org" dst="host-28.simgrid.org">
+		<link_ctn id="link-1"/>
+		<link_ctn id="link-28"/>
+	</route>
+	<route src="host-1.simgrid.org" dst="host-29.simgrid.org">
+		<link_ctn id="link-1"/>
+		<link_ctn id="link-29"/>
+	</route>
+	<route src="host-1.simgrid.org" dst="host-30.simgrid.org">
+		<link_ctn id="link-1"/>
+		<link_ctn id="link-30"/>
+	</route>
+	<route src="host-1.simgrid.org" dst="host-31.simgrid.org">
+		<link_ctn id="link-1"/>
+		<link_ctn id="link-31"/>
+	</route>
+	<route src="host-2.simgrid.org" dst="host-3.simgrid.org">
+		<link_ctn id="link-2"/>
+		<link_ctn id="link-3"/>
+	</route>
+	<route src="host-2.simgrid.org" dst="host-4.simgrid.org">
+		<link_ctn id="link-2"/>
+		<link_ctn id="link-4"/>
+	</route>
+	<route src="host-2.simgrid.org" dst="host-5.simgrid.org">
+		<link_ctn id="link-2"/>
+		<link_ctn id="link-5"/>
+	</route>
+	<route src="host-2.simgrid.org" dst="host-6.simgrid.org">
+		<link_ctn id="link-2"/>
+		<link_ctn id="link-6"/>
+	</route>
+	<route src="host-2.simgrid.org" dst="host-7.simgrid.org">
+		<link_ctn id="link-2"/>
+		<link_ctn id="link-7"/>
+	</route>
+	<route src="host-2.simgrid.org" dst="host-8.simgrid.org">
+		<link_ctn id="link-2"/>
+		<link_ctn id="link-8"/>
+	</route>
+	<route src="host-2.simgrid.org" dst="host-9.simgrid.org">
+		<link_ctn id="link-2"/>
+		<link_ctn id="link-9"/>
+	</route>
+	<route src="host-2.simgrid.org" dst="host-10.simgrid.org">
+		<link_ctn id="link-2"/>
+		<link_ctn id="link-10"/>
+	</route>
+	<route src="host-2.simgrid.org" dst="host-11.simgrid.org">
+		<link_ctn id="link-2"/>
+		<link_ctn id="link-11"/>
+	</route>
+	<route src="host-2.simgrid.org" dst="host-12.simgrid.org">
+		<link_ctn id="link-2"/>
+		<link_ctn id="link-12"/>
+	</route>
+	<route src="host-2.simgrid.org" dst="host-13.simgrid.org">
+		<link_ctn id="link-2"/>
+		<link_ctn id="link-13"/>
+	</route>
+	<route src="host-2.simgrid.org" dst="host-14.simgrid.org">
+		<link_ctn id="link-2"/>
+		<link_ctn id="link-14"/>
+	</route>
+	<route src="host-2.simgrid.org" dst="host-15.simgrid.org">
+		<link_ctn id="link-2"/>
+		<link_ctn id="link-15"/>
+	</route>
+	<route src="host-2.simgrid.org" dst="host-16.simgrid.org">
+		<link_ctn id="link-2"/>
+		<link_ctn id="link-16"/>
+	</route>
+	<route src="host-2.simgrid.org" dst="host-17.simgrid.org">
+		<link_ctn id="link-2"/>
+		<link_ctn id="link-17"/>
+	</route>
+	<route src="host-2.simgrid.org" dst="host-18.simgrid.org">
+		<link_ctn id="link-2"/>
+		<link_ctn id="link-18"/>
+	</route>
+	<route src="host-2.simgrid.org" dst="host-19.simgrid.org">
+		<link_ctn id="link-2"/>
+		<link_ctn id="link-19"/>
+	</route>
+	<route src="host-2.simgrid.org" dst="host-20.simgrid.org">
+		<link_ctn id="link-2"/>
+		<link_ctn id="link-20"/>
+	</route>
+	<route src="host-2.simgrid.org" dst="host-21.simgrid.org">
+		<link_ctn id="link-2"/>
+		<link_ctn id="link-21"/>
+	</route>
+	<route src="host-2.simgrid.org" dst="host-22.simgrid.org">
+		<link_ctn id="link-2"/>
+		<link_ctn id="link-22"/>
+	</route>
+	<route src="host-2.simgrid.org" dst="host-23.simgrid.org">
+		<link_ctn id="link-2"/>
+		<link_ctn id="link-23"/>
+	</route>
+	<route src="host-2.simgrid.org" dst="host-24.simgrid.org">
+		<link_ctn id="link-2"/>
+		<link_ctn id="link-24"/>
+	</route>
+	<route src="host-2.simgrid.org" dst="host-25.simgrid.org">
+		<link_ctn id="link-2"/>
+		<link_ctn id="link-25"/>
+	</route>
+	<route src="host-2.simgrid.org" dst="host-26.simgrid.org">
+		<link_ctn id="link-2"/>
+		<link_ctn id="link-26"/>
+	</route>
+	<route src="host-2.simgrid.org" dst="host-27.simgrid.org">
+		<link_ctn id="link-2"/>
+		<link_ctn id="link-27"/>
+	</route>
+	<route src="host-2.simgrid.org" dst="host-28.simgrid.org">
+		<link_ctn id="link-2"/>
+		<link_ctn id="link-28"/>
+	</route>
+	<route src="host-2.simgrid.org" dst="host-29.simgrid.org">
+		<link_ctn id="link-2"/>
+		<link_ctn id="link-29"/>
+	</route>
+	<route src="host-2.simgrid.org" dst="host-30.simgrid.org">
+		<link_ctn id="link-2"/>
+		<link_ctn id="link-30"/>
+	</route>
+	<route src="host-2.simgrid.org" dst="host-31.simgrid.org">
+		<link_ctn id="link-2"/>
+		<link_ctn id="link-31"/>
+	</route>
+	<route src="host-3.simgrid.org" dst="host-4.simgrid.org">
+		<link_ctn id="link-3"/>
+		<link_ctn id="link-4"/>
+	</route>
+	<route src="host-3.simgrid.org" dst="host-5.simgrid.org">
+		<link_ctn id="link-3"/>
+		<link_ctn id="link-5"/>
+	</route>
+	<route src="host-3.simgrid.org" dst="host-6.simgrid.org">
+		<link_ctn id="link-3"/>
+		<link_ctn id="link-6"/>
+	</route>
+	<route src="host-3.simgrid.org" dst="host-7.simgrid.org">
+		<link_ctn id="link-3"/>
+		<link_ctn id="link-7"/>
+	</route>
+	<route src="host-3.simgrid.org" dst="host-8.simgrid.org">
+		<link_ctn id="link-3"/>
+		<link_ctn id="link-8"/>
+	</route>
+	<route src="host-3.simgrid.org" dst="host-9.simgrid.org">
+		<link_ctn id="link-3"/>
+		<link_ctn id="link-9"/>
+	</route>
+	<route src="host-3.simgrid.org" dst="host-10.simgrid.org">
+		<link_ctn id="link-3"/>
+		<link_ctn id="link-10"/>
+	</route>
+	<route src="host-3.simgrid.org" dst="host-11.simgrid.org">
+		<link_ctn id="link-3"/>
+		<link_ctn id="link-11"/>
+	</route>
+	<route src="host-3.simgrid.org" dst="host-12.simgrid.org">
+		<link_ctn id="link-3"/>
+		<link_ctn id="link-12"/>
+	</route>
+	<route src="host-3.simgrid.org" dst="host-13.simgrid.org">
+		<link_ctn id="link-3"/>
+		<link_ctn id="link-13"/>
+	</route>
+	<route src="host-3.simgrid.org" dst="host-14.simgrid.org">
+		<link_ctn id="link-3"/>
+		<link_ctn id="link-14"/>
+	</route>
+	<route src="host-3.simgrid.org" dst="host-15.simgrid.org">
+		<link_ctn id="link-3"/>
+		<link_ctn id="link-15"/>
+	</route>
+	<route src="host-3.simgrid.org" dst="host-16.simgrid.org">
+		<link_ctn id="link-3"/>
+		<link_ctn id="link-16"/>
+	</route>
+	<route src="host-3.simgrid.org" dst="host-17.simgrid.org">
+		<link_ctn id="link-3"/>
+		<link_ctn id="link-17"/>
+	</route>
+	<route src="host-3.simgrid.org" dst="host-18.simgrid.org">
+		<link_ctn id="link-3"/>
+		<link_ctn id="link-18"/>
+	</route>
+	<route src="host-3.simgrid.org" dst="host-19.simgrid.org">
+		<link_ctn id="link-3"/>
+		<link_ctn id="link-19"/>
+	</route>
+	<route src="host-3.simgrid.org" dst="host-20.simgrid.org">
+		<link_ctn id="link-3"/>
+		<link_ctn id="link-20"/>
+	</route>
+	<route src="host-3.simgrid.org" dst="host-21.simgrid.org">
+		<link_ctn id="link-3"/>
+		<link_ctn id="link-21"/>
+	</route>
+	<route src="host-3.simgrid.org" dst="host-22.simgrid.org">
+		<link_ctn id="link-3"/>
+		<link_ctn id="link-22"/>
+	</route>
+	<route src="host-3.simgrid.org" dst="host-23.simgrid.org">
+		<link_ctn id="link-3"/>
+		<link_ctn id="link-23"/>
+	</route>
+	<route src="host-3.simgrid.org" dst="host-24.simgrid.org">
+		<link_ctn id="link-3"/>
+		<link_ctn id="link-24"/>
+	</route>
+	<route src="host-3.simgrid.org" dst="host-25.simgrid.org">
+		<link_ctn id="link-3"/>
+		<link_ctn id="link-25"/>
+	</route>
+	<route src="host-3.simgrid.org" dst="host-26.simgrid.org">
+		<link_ctn id="link-3"/>
+		<link_ctn id="link-26"/>
+	</route>
+	<route src="host-3.simgrid.org" dst="host-27.simgrid.org">
+		<link_ctn id="link-3"/>
+		<link_ctn id="link-27"/>
+	</route>
+	<route src="host-3.simgrid.org" dst="host-28.simgrid.org">
+		<link_ctn id="link-3"/>
+		<link_ctn id="link-28"/>
+	</route>
+	<route src="host-3.simgrid.org" dst="host-29.simgrid.org">
+		<link_ctn id="link-3"/>
+		<link_ctn id="link-29"/>
+	</route>
+	<route src="host-3.simgrid.org" dst="host-30.simgrid.org">
+		<link_ctn id="link-3"/>
+		<link_ctn id="link-30"/>
+	</route>
+	<route src="host-3.simgrid.org" dst="host-31.simgrid.org">
+		<link_ctn id="link-3"/>
+		<link_ctn id="link-31"/>
+	</route>
+	<route src="host-4.simgrid.org" dst="host-5.simgrid.org">
+		<link_ctn id="link-4"/>
+		<link_ctn id="link-5"/>
+	</route>
+	<route src="host-4.simgrid.org" dst="host-6.simgrid.org">
+		<link_ctn id="link-4"/>
+		<link_ctn id="link-6"/>
+	</route>
+	<route src="host-4.simgrid.org" dst="host-7.simgrid.org">
+		<link_ctn id="link-4"/>
+		<link_ctn id="link-7"/>
+	</route>
+	<route src="host-4.simgrid.org" dst="host-8.simgrid.org">
+		<link_ctn id="link-4"/>
+		<link_ctn id="link-8"/>
+	</route>
+	<route src="host-4.simgrid.org" dst="host-9.simgrid.org">
+		<link_ctn id="link-4"/>
+		<link_ctn id="link-9"/>
+	</route>
+	<route src="host-4.simgrid.org" dst="host-10.simgrid.org">
+		<link_ctn id="link-4"/>
+		<link_ctn id="link-10"/>
+	</route>
+	<route src="host-4.simgrid.org" dst="host-11.simgrid.org">
+		<link_ctn id="link-4"/>
+		<link_ctn id="link-11"/>
+	</route>
+	<route src="host-4.simgrid.org" dst="host-12.simgrid.org">
+		<link_ctn id="link-4"/>
+		<link_ctn id="link-12"/>
+	</route>
+	<route src="host-4.simgrid.org" dst="host-13.simgrid.org">
+		<link_ctn id="link-4"/>
+		<link_ctn id="link-13"/>
+	</route>
+	<route src="host-4.simgrid.org" dst="host-14.simgrid.org">
+		<link_ctn id="link-4"/>
+		<link_ctn id="link-14"/>
+	</route>
+	<route src="host-4.simgrid.org" dst="host-15.simgrid.org">
+		<link_ctn id="link-4"/>
+		<link_ctn id="link-15"/>
+	</route>
+	<route src="host-4.simgrid.org" dst="host-16.simgrid.org">
+		<link_ctn id="link-4"/>
+		<link_ctn id="link-16"/>
+	</route>
+	<route src="host-4.simgrid.org" dst="host-17.simgrid.org">
+		<link_ctn id="link-4"/>
+		<link_ctn id="link-17"/>
+	</route>
+	<route src="host-4.simgrid.org" dst="host-18.simgrid.org">
+		<link_ctn id="link-4"/>
+		<link_ctn id="link-18"/>
+	</route>
+	<route src="host-4.simgrid.org" dst="host-19.simgrid.org">
+		<link_ctn id="link-4"/>
+		<link_ctn id="link-19"/>
+	</route>
+	<route src="host-4.simgrid.org" dst="host-20.simgrid.org">
+		<link_ctn id="link-4"/>
+		<link_ctn id="link-20"/>
+	</route>
+	<route src="host-4.simgrid.org" dst="host-21.simgrid.org">
+		<link_ctn id="link-4"/>
+		<link_ctn id="link-21"/>
+	</route>
+	<route src="host-4.simgrid.org" dst="host-22.simgrid.org">
+		<link_ctn id="link-4"/>
+		<link_ctn id="link-22"/>
+	</route>
+	<route src="host-4.simgrid.org" dst="host-23.simgrid.org">
+		<link_ctn id="link-4"/>
+		<link_ctn id="link-23"/>
+	</route>
+	<route src="host-4.simgrid.org" dst="host-24.simgrid.org">
+		<link_ctn id="link-4"/>
+		<link_ctn id="link-24"/>
+	</route>
+	<route src="host-4.simgrid.org" dst="host-25.simgrid.org">
+		<link_ctn id="link-4"/>
+		<link_ctn id="link-25"/>
+	</route>
+	<route src="host-4.simgrid.org" dst="host-26.simgrid.org">
+		<link_ctn id="link-4"/>
+		<link_ctn id="link-26"/>
+	</route>
+	<route src="host-4.simgrid.org" dst="host-27.simgrid.org">
+		<link_ctn id="link-4"/>
+		<link_ctn id="link-27"/>
+	</route>
+	<route src="host-4.simgrid.org" dst="host-28.simgrid.org">
+		<link_ctn id="link-4"/>
+		<link_ctn id="link-28"/>
+	</route>
+	<route src="host-4.simgrid.org" dst="host-29.simgrid.org">
+		<link_ctn id="link-4"/>
+		<link_ctn id="link-29"/>
+	</route>
+	<route src="host-4.simgrid.org" dst="host-30.simgrid.org">
+		<link_ctn id="link-4"/>
+		<link_ctn id="link-30"/>
+	</route>
+	<route src="host-4.simgrid.org" dst="host-31.simgrid.org">
+		<link_ctn id="link-4"/>
+		<link_ctn id="link-31"/>
+	</route>
+	<route src="host-5.simgrid.org" dst="host-6.simgrid.org">
+		<link_ctn id="link-5"/>
+		<link_ctn id="link-6"/>
+	</route>
+	<route src="host-5.simgrid.org" dst="host-7.simgrid.org">
+		<link_ctn id="link-5"/>
+		<link_ctn id="link-7"/>
+	</route>
+	<route src="host-5.simgrid.org" dst="host-8.simgrid.org">
+		<link_ctn id="link-5"/>
+		<link_ctn id="link-8"/>
+	</route>
+	<route src="host-5.simgrid.org" dst="host-9.simgrid.org">
+		<link_ctn id="link-5"/>
+		<link_ctn id="link-9"/>
+	</route>
+	<route src="host-5.simgrid.org" dst="host-10.simgrid.org">
+		<link_ctn id="link-5"/>
+		<link_ctn id="link-10"/>
+	</route>
+	<route src="host-5.simgrid.org" dst="host-11.simgrid.org">
+		<link_ctn id="link-5"/>
+		<link_ctn id="link-11"/>
+	</route>
+	<route src="host-5.simgrid.org" dst="host-12.simgrid.org">
+		<link_ctn id="link-5"/>
+		<link_ctn id="link-12"/>
+	</route>
+	<route src="host-5.simgrid.org" dst="host-13.simgrid.org">
+		<link_ctn id="link-5"/>
+		<link_ctn id="link-13"/>
+	</route>
+	<route src="host-5.simgrid.org" dst="host-14.simgrid.org">
+		<link_ctn id="link-5"/>
+		<link_ctn id="link-14"/>
+	</route>
+	<route src="host-5.simgrid.org" dst="host-15.simgrid.org">
+		<link_ctn id="link-5"/>
+		<link_ctn id="link-15"/>
+	</route>
+	<route src="host-5.simgrid.org" dst="host-16.simgrid.org">
+		<link_ctn id="link-5"/>
+		<link_ctn id="link-16"/>
+	</route>
+	<route src="host-5.simgrid.org" dst="host-17.simgrid.org">
+		<link_ctn id="link-5"/>
+		<link_ctn id="link-17"/>
+	</route>
+	<route src="host-5.simgrid.org" dst="host-18.simgrid.org">
+		<link_ctn id="link-5"/>
+		<link_ctn id="link-18"/>
+	</route>
+	<route src="host-5.simgrid.org" dst="host-19.simgrid.org">
+		<link_ctn id="link-5"/>
+		<link_ctn id="link-19"/>
+	</route>
+	<route src="host-5.simgrid.org" dst="host-20.simgrid.org">
+		<link_ctn id="link-5"/>
+		<link_ctn id="link-20"/>
+	</route>
+	<route src="host-5.simgrid.org" dst="host-21.simgrid.org">
+		<link_ctn id="link-5"/>
+		<link_ctn id="link-21"/>
+	</route>
+	<route src="host-5.simgrid.org" dst="host-22.simgrid.org">
+		<link_ctn id="link-5"/>
+		<link_ctn id="link-22"/>
+	</route>
+	<route src="host-5.simgrid.org" dst="host-23.simgrid.org">
+		<link_ctn id="link-5"/>
+		<link_ctn id="link-23"/>
+	</route>
+	<route src="host-5.simgrid.org" dst="host-24.simgrid.org">
+		<link_ctn id="link-5"/>
+		<link_ctn id="link-24"/>
+	</route>
+	<route src="host-5.simgrid.org" dst="host-25.simgrid.org">
+		<link_ctn id="link-5"/>
+		<link_ctn id="link-25"/>
+	</route>
+	<route src="host-5.simgrid.org" dst="host-26.simgrid.org">
+		<link_ctn id="link-5"/>
+		<link_ctn id="link-26"/>
+	</route>
+	<route src="host-5.simgrid.org" dst="host-27.simgrid.org">
+		<link_ctn id="link-5"/>
+		<link_ctn id="link-27"/>
+	</route>
+	<route src="host-5.simgrid.org" dst="host-28.simgrid.org">
+		<link_ctn id="link-5"/>
+		<link_ctn id="link-28"/>
+	</route>
+	<route src="host-5.simgrid.org" dst="host-29.simgrid.org">
+		<link_ctn id="link-5"/>
+		<link_ctn id="link-29"/>
+	</route>
+	<route src="host-5.simgrid.org" dst="host-30.simgrid.org">
+		<link_ctn id="link-5"/>
+		<link_ctn id="link-30"/>
+	</route>
+	<route src="host-5.simgrid.org" dst="host-31.simgrid.org">
+		<link_ctn id="link-5"/>
+		<link_ctn id="link-31"/>
+	</route>
+	<route src="host-6.simgrid.org" dst="host-7.simgrid.org">
+		<link_ctn id="link-6"/>
+		<link_ctn id="link-7"/>
+	</route>
+	<route src="host-6.simgrid.org" dst="host-8.simgrid.org">
+		<link_ctn id="link-6"/>
+		<link_ctn id="link-8"/>
+	</route>
+	<route src="host-6.simgrid.org" dst="host-9.simgrid.org">
+		<link_ctn id="link-6"/>
+		<link_ctn id="link-9"/>
+	</route>
+	<route src="host-6.simgrid.org" dst="host-10.simgrid.org">
+		<link_ctn id="link-6"/>
+		<link_ctn id="link-10"/>
+	</route>
+	<route src="host-6.simgrid.org" dst="host-11.simgrid.org">
+		<link_ctn id="link-6"/>
+		<link_ctn id="link-11"/>
+	</route>
+	<route src="host-6.simgrid.org" dst="host-12.simgrid.org">
+		<link_ctn id="link-6"/>
+		<link_ctn id="link-12"/>
+	</route>
+	<route src="host-6.simgrid.org" dst="host-13.simgrid.org">
+		<link_ctn id="link-6"/>
+		<link_ctn id="link-13"/>
+	</route>
+	<route src="host-6.simgrid.org" dst="host-14.simgrid.org">
+		<link_ctn id="link-6"/>
+		<link_ctn id="link-14"/>
+	</route>
+	<route src="host-6.simgrid.org" dst="host-15.simgrid.org">
+		<link_ctn id="link-6"/>
+		<link_ctn id="link-15"/>
+	</route>
+	<route src="host-6.simgrid.org" dst="host-16.simgrid.org">
+		<link_ctn id="link-6"/>
+		<link_ctn id="link-16"/>
+	</route>
+	<route src="host-6.simgrid.org" dst="host-17.simgrid.org">
+		<link_ctn id="link-6"/>
+		<link_ctn id="link-17"/>
+	</route>
+	<route src="host-6.simgrid.org" dst="host-18.simgrid.org">
+		<link_ctn id="link-6"/>
+		<link_ctn id="link-18"/>
+	</route>
+	<route src="host-6.simgrid.org" dst="host-19.simgrid.org">
+		<link_ctn id="link-6"/>
+		<link_ctn id="link-19"/>
+	</route>
+	<route src="host-6.simgrid.org" dst="host-20.simgrid.org">
+		<link_ctn id="link-6"/>
+		<link_ctn id="link-20"/>
+	</route>
+	<route src="host-6.simgrid.org" dst="host-21.simgrid.org">
+		<link_ctn id="link-6"/>
+		<link_ctn id="link-21"/>
+	</route>
+	<route src="host-6.simgrid.org" dst="host-22.simgrid.org">
+		<link_ctn id="link-6"/>
+		<link_ctn id="link-22"/>
+	</route>
+	<route src="host-6.simgrid.org" dst="host-23.simgrid.org">
+		<link_ctn id="link-6"/>
+		<link_ctn id="link-23"/>
+	</route>
+	<route src="host-6.simgrid.org" dst="host-24.simgrid.org">
+		<link_ctn id="link-6"/>
+		<link_ctn id="link-24"/>
+	</route>
+	<route src="host-6.simgrid.org" dst="host-25.simgrid.org">
+		<link_ctn id="link-6"/>
+		<link_ctn id="link-25"/>
+	</route>
+	<route src="host-6.simgrid.org" dst="host-26.simgrid.org">
+		<link_ctn id="link-6"/>
+		<link_ctn id="link-26"/>
+	</route>
+	<route src="host-6.simgrid.org" dst="host-27.simgrid.org">
+		<link_ctn id="link-6"/>
+		<link_ctn id="link-27"/>
+	</route>
+	<route src="host-6.simgrid.org" dst="host-28.simgrid.org">
+		<link_ctn id="link-6"/>
+		<link_ctn id="link-28"/>
+	</route>
+	<route src="host-6.simgrid.org" dst="host-29.simgrid.org">
+		<link_ctn id="link-6"/>
+		<link_ctn id="link-29"/>
+	</route>
+	<route src="host-6.simgrid.org" dst="host-30.simgrid.org">
+		<link_ctn id="link-6"/>
+		<link_ctn id="link-30"/>
+	</route>
+	<route src="host-6.simgrid.org" dst="host-31.simgrid.org">
+		<link_ctn id="link-6"/>
+		<link_ctn id="link-31"/>
+	</route>
+	<route src="host-7.simgrid.org" dst="host-8.simgrid.org">
+		<link_ctn id="link-7"/>
+		<link_ctn id="link-8"/>
+	</route>
+	<route src="host-7.simgrid.org" dst="host-9.simgrid.org">
+		<link_ctn id="link-7"/>
+		<link_ctn id="link-9"/>
+	</route>
+	<route src="host-7.simgrid.org" dst="host-10.simgrid.org">
+		<link_ctn id="link-7"/>
+		<link_ctn id="link-10"/>
+	</route>
+	<route src="host-7.simgrid.org" dst="host-11.simgrid.org">
+		<link_ctn id="link-7"/>
+		<link_ctn id="link-11"/>
+	</route>
+	<route src="host-7.simgrid.org" dst="host-12.simgrid.org">
+		<link_ctn id="link-7"/>
+		<link_ctn id="link-12"/>
+	</route>
+	<route src="host-7.simgrid.org" dst="host-13.simgrid.org">
+		<link_ctn id="link-7"/>
+		<link_ctn id="link-13"/>
+	</route>
+	<route src="host-7.simgrid.org" dst="host-14.simgrid.org">
+		<link_ctn id="link-7"/>
+		<link_ctn id="link-14"/>
+	</route>
+	<route src="host-7.simgrid.org" dst="host-15.simgrid.org">
+		<link_ctn id="link-7"/>
+		<link_ctn id="link-15"/>
+	</route>
+	<route src="host-7.simgrid.org" dst="host-16.simgrid.org">
+		<link_ctn id="link-7"/>
+		<link_ctn id="link-16"/>
+	</route>
+	<route src="host-7.simgrid.org" dst="host-17.simgrid.org">
+		<link_ctn id="link-7"/>
+		<link_ctn id="link-17"/>
+	</route>
+	<route src="host-7.simgrid.org" dst="host-18.simgrid.org">
+		<link_ctn id="link-7"/>
+		<link_ctn id="link-18"/>
+	</route>
+	<route src="host-7.simgrid.org" dst="host-19.simgrid.org">
+		<link_ctn id="link-7"/>
+		<link_ctn id="link-19"/>
+	</route>
+	<route src="host-7.simgrid.org" dst="host-20.simgrid.org">
+		<link_ctn id="link-7"/>
+		<link_ctn id="link-20"/>
+	</route>
+	<route src="host-7.simgrid.org" dst="host-21.simgrid.org">
+		<link_ctn id="link-7"/>
+		<link_ctn id="link-21"/>
+	</route>
+	<route src="host-7.simgrid.org" dst="host-22.simgrid.org">
+		<link_ctn id="link-7"/>
+		<link_ctn id="link-22"/>
+	</route>
+	<route src="host-7.simgrid.org" dst="host-23.simgrid.org">
+		<link_ctn id="link-7"/>
+		<link_ctn id="link-23"/>
+	</route>
+	<route src="host-7.simgrid.org" dst="host-24.simgrid.org">
+		<link_ctn id="link-7"/>
+		<link_ctn id="link-24"/>
+	</route>
+	<route src="host-7.simgrid.org" dst="host-25.simgrid.org">
+		<link_ctn id="link-7"/>
+		<link_ctn id="link-25"/>
+	</route>
+	<route src="host-7.simgrid.org" dst="host-26.simgrid.org">
+		<link_ctn id="link-7"/>
+		<link_ctn id="link-26"/>
+	</route>
+	<route src="host-7.simgrid.org" dst="host-27.simgrid.org">
+		<link_ctn id="link-7"/>
+		<link_ctn id="link-27"/>
+	</route>
+	<route src="host-7.simgrid.org" dst="host-28.simgrid.org">
+		<link_ctn id="link-7"/>
+		<link_ctn id="link-28"/>
+	</route>
+	<route src="host-7.simgrid.org" dst="host-29.simgrid.org">
+		<link_ctn id="link-7"/>
+		<link_ctn id="link-29"/>
+	</route>
+	<route src="host-7.simgrid.org" dst="host-30.simgrid.org">
+		<link_ctn id="link-7"/>
+		<link_ctn id="link-30"/>
+	</route>
+	<route src="host-7.simgrid.org" dst="host-31.simgrid.org">
+		<link_ctn id="link-7"/>
+		<link_ctn id="link-31"/>
+	</route>
+	<route src="host-8.simgrid.org" dst="host-9.simgrid.org">
+		<link_ctn id="link-8"/>
+		<link_ctn id="link-9"/>
+	</route>
+	<route src="host-8.simgrid.org" dst="host-10.simgrid.org">
+		<link_ctn id="link-8"/>
+		<link_ctn id="link-10"/>
+	</route>
+	<route src="host-8.simgrid.org" dst="host-11.simgrid.org">
+		<link_ctn id="link-8"/>
+		<link_ctn id="link-11"/>
+	</route>
+	<route src="host-8.simgrid.org" dst="host-12.simgrid.org">
+		<link_ctn id="link-8"/>
+		<link_ctn id="link-12"/>
+	</route>
+	<route src="host-8.simgrid.org" dst="host-13.simgrid.org">
+		<link_ctn id="link-8"/>
+		<link_ctn id="link-13"/>
+	</route>
+	<route src="host-8.simgrid.org" dst="host-14.simgrid.org">
+		<link_ctn id="link-8"/>
+		<link_ctn id="link-14"/>
+	</route>
+	<route src="host-8.simgrid.org" dst="host-15.simgrid.org">
+		<link_ctn id="link-8"/>
+		<link_ctn id="link-15"/>
+	</route>
+	<route src="host-8.simgrid.org" dst="host-16.simgrid.org">
+		<link_ctn id="link-8"/>
+		<link_ctn id="link-16"/>
+	</route>
+	<route src="host-8.simgrid.org" dst="host-17.simgrid.org">
+		<link_ctn id="link-8"/>
+		<link_ctn id="link-17"/>
+	</route>
+	<route src="host-8.simgrid.org" dst="host-18.simgrid.org">
+		<link_ctn id="link-8"/>
+		<link_ctn id="link-18"/>
+	</route>
+	<route src="host-8.simgrid.org" dst="host-19.simgrid.org">
+		<link_ctn id="link-8"/>
+		<link_ctn id="link-19"/>
+	</route>
+	<route src="host-8.simgrid.org" dst="host-20.simgrid.org">
+		<link_ctn id="link-8"/>
+		<link_ctn id="link-20"/>
+	</route>
+	<route src="host-8.simgrid.org" dst="host-21.simgrid.org">
+		<link_ctn id="link-8"/>
+		<link_ctn id="link-21"/>
+	</route>
+	<route src="host-8.simgrid.org" dst="host-22.simgrid.org">
+		<link_ctn id="link-8"/>
+		<link_ctn id="link-22"/>
+	</route>
+	<route src="host-8.simgrid.org" dst="host-23.simgrid.org">
+		<link_ctn id="link-8"/>
+		<link_ctn id="link-23"/>
+	</route>
+	<route src="host-8.simgrid.org" dst="host-24.simgrid.org">
+		<link_ctn id="link-8"/>
+		<link_ctn id="link-24"/>
+	</route>
+	<route src="host-8.simgrid.org" dst="host-25.simgrid.org">
+		<link_ctn id="link-8"/>
+		<link_ctn id="link-25"/>
+	</route>
+	<route src="host-8.simgrid.org" dst="host-26.simgrid.org">
+		<link_ctn id="link-8"/>
+		<link_ctn id="link-26"/>
+	</route>
+	<route src="host-8.simgrid.org" dst="host-27.simgrid.org">
+		<link_ctn id="link-8"/>
+		<link_ctn id="link-27"/>
+	</route>
+	<route src="host-8.simgrid.org" dst="host-28.simgrid.org">
+		<link_ctn id="link-8"/>
+		<link_ctn id="link-28"/>
+	</route>
+	<route src="host-8.simgrid.org" dst="host-29.simgrid.org">
+		<link_ctn id="link-8"/>
+		<link_ctn id="link-29"/>
+	</route>
+	<route src="host-8.simgrid.org" dst="host-30.simgrid.org">
+		<link_ctn id="link-8"/>
+		<link_ctn id="link-30"/>
+	</route>
+	<route src="host-8.simgrid.org" dst="host-31.simgrid.org">
+		<link_ctn id="link-8"/>
+		<link_ctn id="link-31"/>
+	</route>
+	<route src="host-9.simgrid.org" dst="host-10.simgrid.org">
+		<link_ctn id="link-9"/>
+		<link_ctn id="link-10"/>
+	</route>
+	<route src="host-9.simgrid.org" dst="host-11.simgrid.org">
+		<link_ctn id="link-9"/>
+		<link_ctn id="link-11"/>
+	</route>
+	<route src="host-9.simgrid.org" dst="host-12.simgrid.org">
+		<link_ctn id="link-9"/>
+		<link_ctn id="link-12"/>
+	</route>
+	<route src="host-9.simgrid.org" dst="host-13.simgrid.org">
+		<link_ctn id="link-9"/>
+		<link_ctn id="link-13"/>
+	</route>
+	<route src="host-9.simgrid.org" dst="host-14.simgrid.org">
+		<link_ctn id="link-9"/>
+		<link_ctn id="link-14"/>
+	</route>
+	<route src="host-9.simgrid.org" dst="host-15.simgrid.org">
+		<link_ctn id="link-9"/>
+		<link_ctn id="link-15"/>
+	</route>
+	<route src="host-9.simgrid.org" dst="host-16.simgrid.org">
+		<link_ctn id="link-9"/>
+		<link_ctn id="link-16"/>
+	</route>
+	<route src="host-9.simgrid.org" dst="host-17.simgrid.org">
+		<link_ctn id="link-9"/>
+		<link_ctn id="link-17"/>
+	</route>
+	<route src="host-9.simgrid.org" dst="host-18.simgrid.org">
+		<link_ctn id="link-9"/>
+		<link_ctn id="link-18"/>
+	</route>
+	<route src="host-9.simgrid.org" dst="host-19.simgrid.org">
+		<link_ctn id="link-9"/>
+		<link_ctn id="link-19"/>
+	</route>
+	<route src="host-9.simgrid.org" dst="host-20.simgrid.org">
+		<link_ctn id="link-9"/>
+		<link_ctn id="link-20"/>
+	</route>
+	<route src="host-9.simgrid.org" dst="host-21.simgrid.org">
+		<link_ctn id="link-9"/>
+		<link_ctn id="link-21"/>
+	</route>
+	<route src="host-9.simgrid.org" dst="host-22.simgrid.org">
+		<link_ctn id="link-9"/>
+		<link_ctn id="link-22"/>
+	</route>
+	<route src="host-9.simgrid.org" dst="host-23.simgrid.org">
+		<link_ctn id="link-9"/>
+		<link_ctn id="link-23"/>
+	</route>
+	<route src="host-9.simgrid.org" dst="host-24.simgrid.org">
+		<link_ctn id="link-9"/>
+		<link_ctn id="link-24"/>
+	</route>
+	<route src="host-9.simgrid.org" dst="host-25.simgrid.org">
+		<link_ctn id="link-9"/>
+		<link_ctn id="link-25"/>
+	</route>
+	<route src="host-9.simgrid.org" dst="host-26.simgrid.org">
+		<link_ctn id="link-9"/>
+		<link_ctn id="link-26"/>
+	</route>
+	<route src="host-9.simgrid.org" dst="host-27.simgrid.org">
+		<link_ctn id="link-9"/>
+		<link_ctn id="link-27"/>
+	</route>
+	<route src="host-9.simgrid.org" dst="host-28.simgrid.org">
+		<link_ctn id="link-9"/>
+		<link_ctn id="link-28"/>
+	</route>
+	<route src="host-9.simgrid.org" dst="host-29.simgrid.org">
+		<link_ctn id="link-9"/>
+		<link_ctn id="link-29"/>
+	</route>
+	<route src="host-9.simgrid.org" dst="host-30.simgrid.org">
+		<link_ctn id="link-9"/>
+		<link_ctn id="link-30"/>
+	</route>
+	<route src="host-9.simgrid.org" dst="host-31.simgrid.org">
+		<link_ctn id="link-9"/>
+		<link_ctn id="link-31"/>
+	</route>
+	<route src="host-10.simgrid.org" dst="host-11.simgrid.org">
+		<link_ctn id="link-10"/>
+		<link_ctn id="link-11"/>
+	</route>
+	<route src="host-10.simgrid.org" dst="host-12.simgrid.org">
+		<link_ctn id="link-10"/>
+		<link_ctn id="link-12"/>
+	</route>
+	<route src="host-10.simgrid.org" dst="host-13.simgrid.org">
+		<link_ctn id="link-10"/>
+		<link_ctn id="link-13"/>
+	</route>
+	<route src="host-10.simgrid.org" dst="host-14.simgrid.org">
+		<link_ctn id="link-10"/>
+		<link_ctn id="link-14"/>
+	</route>
+	<route src="host-10.simgrid.org" dst="host-15.simgrid.org">
+		<link_ctn id="link-10"/>
+		<link_ctn id="link-15"/>
+	</route>
+	<route src="host-10.simgrid.org" dst="host-16.simgrid.org">
+		<link_ctn id="link-10"/>
+		<link_ctn id="link-16"/>
+	</route>
+	<route src="host-10.simgrid.org" dst="host-17.simgrid.org">
+		<link_ctn id="link-10"/>
+		<link_ctn id="link-17"/>
+	</route>
+	<route src="host-10.simgrid.org" dst="host-18.simgrid.org">
+		<link_ctn id="link-10"/>
+		<link_ctn id="link-18"/>
+	</route>
+	<route src="host-10.simgrid.org" dst="host-19.simgrid.org">
+		<link_ctn id="link-10"/>
+		<link_ctn id="link-19"/>
+	</route>
+	<route src="host-10.simgrid.org" dst="host-20.simgrid.org">
+		<link_ctn id="link-10"/>
+		<link_ctn id="link-20"/>
+	</route>
+	<route src="host-10.simgrid.org" dst="host-21.simgrid.org">
+		<link_ctn id="link-10"/>
+		<link_ctn id="link-21"/>
+	</route>
+	<route src="host-10.simgrid.org" dst="host-22.simgrid.org">
+		<link_ctn id="link-10"/>
+		<link_ctn id="link-22"/>
+	</route>
+	<route src="host-10.simgrid.org" dst="host-23.simgrid.org">
+		<link_ctn id="link-10"/>
+		<link_ctn id="link-23"/>
+	</route>
+	<route src="host-10.simgrid.org" dst="host-24.simgrid.org">
+		<link_ctn id="link-10"/>
+		<link_ctn id="link-24"/>
+	</route>
+	<route src="host-10.simgrid.org" dst="host-25.simgrid.org">
+		<link_ctn id="link-10"/>
+		<link_ctn id="link-25"/>
+	</route>
+	<route src="host-10.simgrid.org" dst="host-26.simgrid.org">
+		<link_ctn id="link-10"/>
+		<link_ctn id="link-26"/>
+	</route>
+	<route src="host-10.simgrid.org" dst="host-27.simgrid.org">
+		<link_ctn id="link-10"/>
+		<link_ctn id="link-27"/>
+	</route>
+	<route src="host-10.simgrid.org" dst="host-28.simgrid.org">
+		<link_ctn id="link-10"/>
+		<link_ctn id="link-28"/>
+	</route>
+	<route src="host-10.simgrid.org" dst="host-29.simgrid.org">
+		<link_ctn id="link-10"/>
+		<link_ctn id="link-29"/>
+	</route>
+	<route src="host-10.simgrid.org" dst="host-30.simgrid.org">
+		<link_ctn id="link-10"/>
+		<link_ctn id="link-30"/>
+	</route>
+	<route src="host-10.simgrid.org" dst="host-31.simgrid.org">
+		<link_ctn id="link-10"/>
+		<link_ctn id="link-31"/>
+	</route>
+	<route src="host-11.simgrid.org" dst="host-12.simgrid.org">
+		<link_ctn id="link-11"/>
+		<link_ctn id="link-12"/>
+	</route>
+	<route src="host-11.simgrid.org" dst="host-13.simgrid.org">
+		<link_ctn id="link-11"/>
+		<link_ctn id="link-13"/>
+	</route>
+	<route src="host-11.simgrid.org" dst="host-14.simgrid.org">
+		<link_ctn id="link-11"/>
+		<link_ctn id="link-14"/>
+	</route>
+	<route src="host-11.simgrid.org" dst="host-15.simgrid.org">
+		<link_ctn id="link-11"/>
+		<link_ctn id="link-15"/>
+	</route>
+	<route src="host-11.simgrid.org" dst="host-16.simgrid.org">
+		<link_ctn id="link-11"/>
+		<link_ctn id="link-16"/>
+	</route>
+	<route src="host-11.simgrid.org" dst="host-17.simgrid.org">
+		<link_ctn id="link-11"/>
+		<link_ctn id="link-17"/>
+	</route>
+	<route src="host-11.simgrid.org" dst="host-18.simgrid.org">
+		<link_ctn id="link-11"/>
+		<link_ctn id="link-18"/>
+	</route>
+	<route src="host-11.simgrid.org" dst="host-19.simgrid.org">
+		<link_ctn id="link-11"/>
+		<link_ctn id="link-19"/>
+	</route>
+	<route src="host-11.simgrid.org" dst="host-20.simgrid.org">
+		<link_ctn id="link-11"/>
+		<link_ctn id="link-20"/>
+	</route>
+	<route src="host-11.simgrid.org" dst="host-21.simgrid.org">
+		<link_ctn id="link-11"/>
+		<link_ctn id="link-21"/>
+	</route>
+	<route src="host-11.simgrid.org" dst="host-22.simgrid.org">
+		<link_ctn id="link-11"/>
+		<link_ctn id="link-22"/>
+	</route>
+	<route src="host-11.simgrid.org" dst="host-23.simgrid.org">
+		<link_ctn id="link-11"/>
+		<link_ctn id="link-23"/>
+	</route>
+	<route src="host-11.simgrid.org" dst="host-24.simgrid.org">
+		<link_ctn id="link-11"/>
+		<link_ctn id="link-24"/>
+	</route>
+	<route src="host-11.simgrid.org" dst="host-25.simgrid.org">
+		<link_ctn id="link-11"/>
+		<link_ctn id="link-25"/>
+	</route>
+	<route src="host-11.simgrid.org" dst="host-26.simgrid.org">
+		<link_ctn id="link-11"/>
+		<link_ctn id="link-26"/>
+	</route>
+	<route src="host-11.simgrid.org" dst="host-27.simgrid.org">
+		<link_ctn id="link-11"/>
+		<link_ctn id="link-27"/>
+	</route>
+	<route src="host-11.simgrid.org" dst="host-28.simgrid.org">
+		<link_ctn id="link-11"/>
+		<link_ctn id="link-28"/>
+	</route>
+	<route src="host-11.simgrid.org" dst="host-29.simgrid.org">
+		<link_ctn id="link-11"/>
+		<link_ctn id="link-29"/>
+	</route>
+	<route src="host-11.simgrid.org" dst="host-30.simgrid.org">
+		<link_ctn id="link-11"/>
+		<link_ctn id="link-30"/>
+	</route>
+	<route src="host-11.simgrid.org" dst="host-31.simgrid.org">
+		<link_ctn id="link-11"/>
+		<link_ctn id="link-31"/>
+	</route>
+	<route src="host-12.simgrid.org" dst="host-13.simgrid.org">
+		<link_ctn id="link-12"/>
+		<link_ctn id="link-13"/>
+	</route>
+	<route src="host-12.simgrid.org" dst="host-14.simgrid.org">
+		<link_ctn id="link-12"/>
+		<link_ctn id="link-14"/>
+	</route>
+	<route src="host-12.simgrid.org" dst="host-15.simgrid.org">
+		<link_ctn id="link-12"/>
+		<link_ctn id="link-15"/>
+	</route>
+	<route src="host-12.simgrid.org" dst="host-16.simgrid.org">
+		<link_ctn id="link-12"/>
+		<link_ctn id="link-16"/>
+	</route>
+	<route src="host-12.simgrid.org" dst="host-17.simgrid.org">
+		<link_ctn id="link-12"/>
+		<link_ctn id="link-17"/>
+	</route>
+	<route src="host-12.simgrid.org" dst="host-18.simgrid.org">
+		<link_ctn id="link-12"/>
+		<link_ctn id="link-18"/>
+	</route>
+	<route src="host-12.simgrid.org" dst="host-19.simgrid.org">
+		<link_ctn id="link-12"/>
+		<link_ctn id="link-19"/>
+	</route>
+	<route src="host-12.simgrid.org" dst="host-20.simgrid.org">
+		<link_ctn id="link-12"/>
+		<link_ctn id="link-20"/>
+	</route>
+	<route src="host-12.simgrid.org" dst="host-21.simgrid.org">
+		<link_ctn id="link-12"/>
+		<link_ctn id="link-21"/>
+	</route>
+	<route src="host-12.simgrid.org" dst="host-22.simgrid.org">
+		<link_ctn id="link-12"/>
+		<link_ctn id="link-22"/>
+	</route>
+	<route src="host-12.simgrid.org" dst="host-23.simgrid.org">
+		<link_ctn id="link-12"/>
+		<link_ctn id="link-23"/>
+	</route>
+	<route src="host-12.simgrid.org" dst="host-24.simgrid.org">
+		<link_ctn id="link-12"/>
+		<link_ctn id="link-24"/>
+	</route>
+	<route src="host-12.simgrid.org" dst="host-25.simgrid.org">
+		<link_ctn id="link-12"/>
+		<link_ctn id="link-25"/>
+	</route>
+	<route src="host-12.simgrid.org" dst="host-26.simgrid.org">
+		<link_ctn id="link-12"/>
+		<link_ctn id="link-26"/>
+	</route>
+	<route src="host-12.simgrid.org" dst="host-27.simgrid.org">
+		<link_ctn id="link-12"/>
+		<link_ctn id="link-27"/>
+	</route>
+	<route src="host-12.simgrid.org" dst="host-28.simgrid.org">
+		<link_ctn id="link-12"/>
+		<link_ctn id="link-28"/>
+	</route>
+	<route src="host-12.simgrid.org" dst="host-29.simgrid.org">
+		<link_ctn id="link-12"/>
+		<link_ctn id="link-29"/>
+	</route>
+	<route src="host-12.simgrid.org" dst="host-30.simgrid.org">
+		<link_ctn id="link-12"/>
+		<link_ctn id="link-30"/>
+	</route>
+	<route src="host-12.simgrid.org" dst="host-31.simgrid.org">
+		<link_ctn id="link-12"/>
+		<link_ctn id="link-31"/>
+	</route>
+	<route src="host-13.simgrid.org" dst="host-14.simgrid.org">
+		<link_ctn id="link-13"/>
+		<link_ctn id="link-14"/>
+	</route>
+	<route src="host-13.simgrid.org" dst="host-15.simgrid.org">
+		<link_ctn id="link-13"/>
+		<link_ctn id="link-15"/>
+	</route>
+	<route src="host-13.simgrid.org" dst="host-16.simgrid.org">
+		<link_ctn id="link-13"/>
+		<link_ctn id="link-16"/>
+	</route>
+	<route src="host-13.simgrid.org" dst="host-17.simgrid.org">
+		<link_ctn id="link-13"/>
+		<link_ctn id="link-17"/>
+	</route>
+	<route src="host-13.simgrid.org" dst="host-18.simgrid.org">
+		<link_ctn id="link-13"/>
+		<link_ctn id="link-18"/>
+	</route>
+	<route src="host-13.simgrid.org" dst="host-19.simgrid.org">
+		<link_ctn id="link-13"/>
+		<link_ctn id="link-19"/>
+	</route>
+	<route src="host-13.simgrid.org" dst="host-20.simgrid.org">
+		<link_ctn id="link-13"/>
+		<link_ctn id="link-20"/>
+	</route>
+	<route src="host-13.simgrid.org" dst="host-21.simgrid.org">
+		<link_ctn id="link-13"/>
+		<link_ctn id="link-21"/>
+	</route>
+	<route src="host-13.simgrid.org" dst="host-22.simgrid.org">
+		<link_ctn id="link-13"/>
+		<link_ctn id="link-22"/>
+	</route>
+	<route src="host-13.simgrid.org" dst="host-23.simgrid.org">
+		<link_ctn id="link-13"/>
+		<link_ctn id="link-23"/>
+	</route>
+	<route src="host-13.simgrid.org" dst="host-24.simgrid.org">
+		<link_ctn id="link-13"/>
+		<link_ctn id="link-24"/>
+	</route>
+	<route src="host-13.simgrid.org" dst="host-25.simgrid.org">
+		<link_ctn id="link-13"/>
+		<link_ctn id="link-25"/>
+	</route>
+	<route src="host-13.simgrid.org" dst="host-26.simgrid.org">
+		<link_ctn id="link-13"/>
+		<link_ctn id="link-26"/>
+	</route>
+	<route src="host-13.simgrid.org" dst="host-27.simgrid.org">
+		<link_ctn id="link-13"/>
+		<link_ctn id="link-27"/>
+	</route>
+	<route src="host-13.simgrid.org" dst="host-28.simgrid.org">
+		<link_ctn id="link-13"/>
+		<link_ctn id="link-28"/>
+	</route>
+	<route src="host-13.simgrid.org" dst="host-29.simgrid.org">
+		<link_ctn id="link-13"/>
+		<link_ctn id="link-29"/>
+	</route>
+	<route src="host-13.simgrid.org" dst="host-30.simgrid.org">
+		<link_ctn id="link-13"/>
+		<link_ctn id="link-30"/>
+	</route>
+	<route src="host-13.simgrid.org" dst="host-31.simgrid.org">
+		<link_ctn id="link-13"/>
+		<link_ctn id="link-31"/>
+	</route>
+	<route src="host-14.simgrid.org" dst="host-15.simgrid.org">
+		<link_ctn id="link-14"/>
+		<link_ctn id="link-15"/>
+	</route>
+	<route src="host-14.simgrid.org" dst="host-16.simgrid.org">
+		<link_ctn id="link-14"/>
+		<link_ctn id="link-16"/>
+	</route>
+	<route src="host-14.simgrid.org" dst="host-17.simgrid.org">
+		<link_ctn id="link-14"/>
+		<link_ctn id="link-17"/>
+	</route>
+	<route src="host-14.simgrid.org" dst="host-18.simgrid.org">
+		<link_ctn id="link-14"/>
+		<link_ctn id="link-18"/>
+	</route>
+	<route src="host-14.simgrid.org" dst="host-19.simgrid.org">
+		<link_ctn id="link-14"/>
+		<link_ctn id="link-19"/>
+	</route>
+	<route src="host-14.simgrid.org" dst="host-20.simgrid.org">
+		<link_ctn id="link-14"/>
+		<link_ctn id="link-20"/>
+	</route>
+	<route src="host-14.simgrid.org" dst="host-21.simgrid.org">
+		<link_ctn id="link-14"/>
+		<link_ctn id="link-21"/>
+	</route>
+	<route src="host-14.simgrid.org" dst="host-22.simgrid.org">
+		<link_ctn id="link-14"/>
+		<link_ctn id="link-22"/>
+	</route>
+	<route src="host-14.simgrid.org" dst="host-23.simgrid.org">
+		<link_ctn id="link-14"/>
+		<link_ctn id="link-23"/>
+	</route>
+	<route src="host-14.simgrid.org" dst="host-24.simgrid.org">
+		<link_ctn id="link-14"/>
+		<link_ctn id="link-24"/>
+	</route>
+	<route src="host-14.simgrid.org" dst="host-25.simgrid.org">
+		<link_ctn id="link-14"/>
+		<link_ctn id="link-25"/>
+	</route>
+	<route src="host-14.simgrid.org" dst="host-26.simgrid.org">
+		<link_ctn id="link-14"/>
+		<link_ctn id="link-26"/>
+	</route>
+	<route src="host-14.simgrid.org" dst="host-27.simgrid.org">
+		<link_ctn id="link-14"/>
+		<link_ctn id="link-27"/>
+	</route>
+	<route src="host-14.simgrid.org" dst="host-28.simgrid.org">
+		<link_ctn id="link-14"/>
+		<link_ctn id="link-28"/>
+	</route>
+	<route src="host-14.simgrid.org" dst="host-29.simgrid.org">
+		<link_ctn id="link-14"/>
+		<link_ctn id="link-29"/>
+	</route>
+	<route src="host-14.simgrid.org" dst="host-30.simgrid.org">
+		<link_ctn id="link-14"/>
+		<link_ctn id="link-30"/>
+	</route>
+	<route src="host-14.simgrid.org" dst="host-31.simgrid.org">
+		<link_ctn id="link-14"/>
+		<link_ctn id="link-31"/>
+	</route>
+	<route src="host-15.simgrid.org" dst="host-16.simgrid.org">
+		<link_ctn id="link-15"/>
+		<link_ctn id="link-16"/>
+	</route>
+	<route src="host-15.simgrid.org" dst="host-17.simgrid.org">
+		<link_ctn id="link-15"/>
+		<link_ctn id="link-17"/>
+	</route>
+	<route src="host-15.simgrid.org" dst="host-18.simgrid.org">
+		<link_ctn id="link-15"/>
+		<link_ctn id="link-18"/>
+	</route>
+	<route src="host-15.simgrid.org" dst="host-19.simgrid.org">
+		<link_ctn id="link-15"/>
+		<link_ctn id="link-19"/>
+	</route>
+	<route src="host-15.simgrid.org" dst="host-20.simgrid.org">
+		<link_ctn id="link-15"/>
+		<link_ctn id="link-20"/>
+	</route>
+	<route src="host-15.simgrid.org" dst="host-21.simgrid.org">
+		<link_ctn id="link-15"/>
+		<link_ctn id="link-21"/>
+	</route>
+	<route src="host-15.simgrid.org" dst="host-22.simgrid.org">
+		<link_ctn id="link-15"/>
+		<link_ctn id="link-22"/>
+	</route>
+	<route src="host-15.simgrid.org" dst="host-23.simgrid.org">
+		<link_ctn id="link-15"/>
+		<link_ctn id="link-23"/>
+	</route>
+	<route src="host-15.simgrid.org" dst="host-24.simgrid.org">
+		<link_ctn id="link-15"/>
+		<link_ctn id="link-24"/>
+	</route>
+	<route src="host-15.simgrid.org" dst="host-25.simgrid.org">
+		<link_ctn id="link-15"/>
+		<link_ctn id="link-25"/>
+	</route>
+	<route src="host-15.simgrid.org" dst="host-26.simgrid.org">
+		<link_ctn id="link-15"/>
+		<link_ctn id="link-26"/>
+	</route>
+	<route src="host-15.simgrid.org" dst="host-27.simgrid.org">
+		<link_ctn id="link-15"/>
+		<link_ctn id="link-27"/>
+	</route>
+	<route src="host-15.simgrid.org" dst="host-28.simgrid.org">
+		<link_ctn id="link-15"/>
+		<link_ctn id="link-28"/>
+	</route>
+	<route src="host-15.simgrid.org" dst="host-29.simgrid.org">
+		<link_ctn id="link-15"/>
+		<link_ctn id="link-29"/>
+	</route>
+	<route src="host-15.simgrid.org" dst="host-30.simgrid.org">
+		<link_ctn id="link-15"/>
+		<link_ctn id="link-30"/>
+	</route>
+	<route src="host-15.simgrid.org" dst="host-31.simgrid.org">
+		<link_ctn id="link-15"/>
+		<link_ctn id="link-31"/>
+	</route>
+	<route src="host-16.simgrid.org" dst="host-17.simgrid.org">
+		<link_ctn id="link-16"/>
+		<link_ctn id="link-17"/>
+	</route>
+	<route src="host-16.simgrid.org" dst="host-18.simgrid.org">
+		<link_ctn id="link-16"/>
+		<link_ctn id="link-18"/>
+	</route>
+	<route src="host-16.simgrid.org" dst="host-19.simgrid.org">
+		<link_ctn id="link-16"/>
+		<link_ctn id="link-19"/>
+	</route>
+	<route src="host-16.simgrid.org" dst="host-20.simgrid.org">
+		<link_ctn id="link-16"/>
+		<link_ctn id="link-20"/>
+	</route>
+	<route src="host-16.simgrid.org" dst="host-21.simgrid.org">
+		<link_ctn id="link-16"/>
+		<link_ctn id="link-21"/>
+	</route>
+	<route src="host-16.simgrid.org" dst="host-22.simgrid.org">
+		<link_ctn id="link-16"/>
+		<link_ctn id="link-22"/>
+	</route>
+	<route src="host-16.simgrid.org" dst="host-23.simgrid.org">
+		<link_ctn id="link-16"/>
+		<link_ctn id="link-23"/>
+	</route>
+	<route src="host-16.simgrid.org" dst="host-24.simgrid.org">
+		<link_ctn id="link-16"/>
+		<link_ctn id="link-24"/>
+	</route>
+	<route src="host-16.simgrid.org" dst="host-25.simgrid.org">
+		<link_ctn id="link-16"/>
+		<link_ctn id="link-25"/>
+	</route>
+	<route src="host-16.simgrid.org" dst="host-26.simgrid.org">
+		<link_ctn id="link-16"/>
+		<link_ctn id="link-26"/>
+	</route>
+	<route src="host-16.simgrid.org" dst="host-27.simgrid.org">
+		<link_ctn id="link-16"/>
+		<link_ctn id="link-27"/>
+	</route>
+	<route src="host-16.simgrid.org" dst="host-28.simgrid.org">
+		<link_ctn id="link-16"/>
+		<link_ctn id="link-28"/>
+	</route>
+	<route src="host-16.simgrid.org" dst="host-29.simgrid.org">
+		<link_ctn id="link-16"/>
+		<link_ctn id="link-29"/>
+	</route>
+	<route src="host-16.simgrid.org" dst="host-30.simgrid.org">
+		<link_ctn id="link-16"/>
+		<link_ctn id="link-30"/>
+	</route>
+	<route src="host-16.simgrid.org" dst="host-31.simgrid.org">
+		<link_ctn id="link-16"/>
+		<link_ctn id="link-31"/>
+	</route>
+	<route src="host-17.simgrid.org" dst="host-18.simgrid.org">
+		<link_ctn id="link-17"/>
+		<link_ctn id="link-18"/>
+	</route>
+	<route src="host-17.simgrid.org" dst="host-19.simgrid.org">
+		<link_ctn id="link-17"/>
+		<link_ctn id="link-19"/>
+	</route>
+	<route src="host-17.simgrid.org" dst="host-20.simgrid.org">
+		<link_ctn id="link-17"/>
+		<link_ctn id="link-20"/>
+	</route>
+	<route src="host-17.simgrid.org" dst="host-21.simgrid.org">
+		<link_ctn id="link-17"/>
+		<link_ctn id="link-21"/>
+	</route>
+	<route src="host-17.simgrid.org" dst="host-22.simgrid.org">
+		<link_ctn id="link-17"/>
+		<link_ctn id="link-22"/>
+	</route>
+	<route src="host-17.simgrid.org" dst="host-23.simgrid.org">
+		<link_ctn id="link-17"/>
+		<link_ctn id="link-23"/>
+	</route>
+	<route src="host-17.simgrid.org" dst="host-24.simgrid.org">
+		<link_ctn id="link-17"/>
+		<link_ctn id="link-24"/>
+	</route>
+	<route src="host-17.simgrid.org" dst="host-25.simgrid.org">
+		<link_ctn id="link-17"/>
+		<link_ctn id="link-25"/>
+	</route>
+	<route src="host-17.simgrid.org" dst="host-26.simgrid.org">
+		<link_ctn id="link-17"/>
+		<link_ctn id="link-26"/>
+	</route>
+	<route src="host-17.simgrid.org" dst="host-27.simgrid.org">
+		<link_ctn id="link-17"/>
+		<link_ctn id="link-27"/>
+	</route>
+	<route src="host-17.simgrid.org" dst="host-28.simgrid.org">
+		<link_ctn id="link-17"/>
+		<link_ctn id="link-28"/>
+	</route>
+	<route src="host-17.simgrid.org" dst="host-29.simgrid.org">
+		<link_ctn id="link-17"/>
+		<link_ctn id="link-29"/>
+	</route>
+	<route src="host-17.simgrid.org" dst="host-30.simgrid.org">
+		<link_ctn id="link-17"/>
+		<link_ctn id="link-30"/>
+	</route>
+	<route src="host-17.simgrid.org" dst="host-31.simgrid.org">
+		<link_ctn id="link-17"/>
+		<link_ctn id="link-31"/>
+	</route>
+	<route src="host-18.simgrid.org" dst="host-19.simgrid.org">
+		<link_ctn id="link-18"/>
+		<link_ctn id="link-19"/>
+	</route>
+	<route src="host-18.simgrid.org" dst="host-20.simgrid.org">
+		<link_ctn id="link-18"/>
+		<link_ctn id="link-20"/>
+	</route>
+	<route src="host-18.simgrid.org" dst="host-21.simgrid.org">
+		<link_ctn id="link-18"/>
+		<link_ctn id="link-21"/>
+	</route>
+	<route src="host-18.simgrid.org" dst="host-22.simgrid.org">
+		<link_ctn id="link-18"/>
+		<link_ctn id="link-22"/>
+	</route>
+	<route src="host-18.simgrid.org" dst="host-23.simgrid.org">
+		<link_ctn id="link-18"/>
+		<link_ctn id="link-23"/>
+	</route>
+	<route src="host-18.simgrid.org" dst="host-24.simgrid.org">
+		<link_ctn id="link-18"/>
+		<link_ctn id="link-24"/>
+	</route>
+	<route src="host-18.simgrid.org" dst="host-25.simgrid.org">
+		<link_ctn id="link-18"/>
+		<link_ctn id="link-25"/>
+	</route>
+	<route src="host-18.simgrid.org" dst="host-26.simgrid.org">
+		<link_ctn id="link-18"/>
+		<link_ctn id="link-26"/>
+	</route>
+	<route src="host-18.simgrid.org" dst="host-27.simgrid.org">
+		<link_ctn id="link-18"/>
+		<link_ctn id="link-27"/>
+	</route>
+	<route src="host-18.simgrid.org" dst="host-28.simgrid.org">
+		<link_ctn id="link-18"/>
+		<link_ctn id="link-28"/>
+	</route>
+	<route src="host-18.simgrid.org" dst="host-29.simgrid.org">
+		<link_ctn id="link-18"/>
+		<link_ctn id="link-29"/>
+	</route>
+	<route src="host-18.simgrid.org" dst="host-30.simgrid.org">
+		<link_ctn id="link-18"/>
+		<link_ctn id="link-30"/>
+	</route>
+	<route src="host-18.simgrid.org" dst="host-31.simgrid.org">
+		<link_ctn id="link-18"/>
+		<link_ctn id="link-31"/>
+	</route>
+	<route src="host-19.simgrid.org" dst="host-20.simgrid.org">
+		<link_ctn id="link-19"/>
+		<link_ctn id="link-20"/>
+	</route>
+	<route src="host-19.simgrid.org" dst="host-21.simgrid.org">
+		<link_ctn id="link-19"/>
+		<link_ctn id="link-21"/>
+	</route>
+	<route src="host-19.simgrid.org" dst="host-22.simgrid.org">
+		<link_ctn id="link-19"/>
+		<link_ctn id="link-22"/>
+	</route>
+	<route src="host-19.simgrid.org" dst="host-23.simgrid.org">
+		<link_ctn id="link-19"/>
+		<link_ctn id="link-23"/>
+	</route>
+	<route src="host-19.simgrid.org" dst="host-24.simgrid.org">
+		<link_ctn id="link-19"/>
+		<link_ctn id="link-24"/>
+	</route>
+	<route src="host-19.simgrid.org" dst="host-25.simgrid.org">
+		<link_ctn id="link-19"/>
+		<link_ctn id="link-25"/>
+	</route>
+	<route src="host-19.simgrid.org" dst="host-26.simgrid.org">
+		<link_ctn id="link-19"/>
+		<link_ctn id="link-26"/>
+	</route>
+	<route src="host-19.simgrid.org" dst="host-27.simgrid.org">
+		<link_ctn id="link-19"/>
+		<link_ctn id="link-27"/>
+	</route>
+	<route src="host-19.simgrid.org" dst="host-28.simgrid.org">
+		<link_ctn id="link-19"/>
+		<link_ctn id="link-28"/>
+	</route>
+	<route src="host-19.simgrid.org" dst="host-29.simgrid.org">
+		<link_ctn id="link-19"/>
+		<link_ctn id="link-29"/>
+	</route>
+	<route src="host-19.simgrid.org" dst="host-30.simgrid.org">
+		<link_ctn id="link-19"/>
+		<link_ctn id="link-30"/>
+	</route>
+	<route src="host-19.simgrid.org" dst="host-31.simgrid.org">
+		<link_ctn id="link-19"/>
+		<link_ctn id="link-31"/>
+	</route>
+	<route src="host-20.simgrid.org" dst="host-21.simgrid.org">
+		<link_ctn id="link-20"/>
+		<link_ctn id="link-21"/>
+	</route>
+	<route src="host-20.simgrid.org" dst="host-22.simgrid.org">
+		<link_ctn id="link-20"/>
+		<link_ctn id="link-22"/>
+	</route>
+	<route src="host-20.simgrid.org" dst="host-23.simgrid.org">
+		<link_ctn id="link-20"/>
+		<link_ctn id="link-23"/>
+	</route>
+	<route src="host-20.simgrid.org" dst="host-24.simgrid.org">
+		<link_ctn id="link-20"/>
+		<link_ctn id="link-24"/>
+	</route>
+	<route src="host-20.simgrid.org" dst="host-25.simgrid.org">
+		<link_ctn id="link-20"/>
+		<link_ctn id="link-25"/>
+	</route>
+	<route src="host-20.simgrid.org" dst="host-26.simgrid.org">
+		<link_ctn id="link-20"/>
+		<link_ctn id="link-26"/>
+	</route>
+	<route src="host-20.simgrid.org" dst="host-27.simgrid.org">
+		<link_ctn id="link-20"/>
+		<link_ctn id="link-27"/>
+	</route>
+	<route src="host-20.simgrid.org" dst="host-28.simgrid.org">
+		<link_ctn id="link-20"/>
+		<link_ctn id="link-28"/>
+	</route>
+	<route src="host-20.simgrid.org" dst="host-29.simgrid.org">
+		<link_ctn id="link-20"/>
+		<link_ctn id="link-29"/>
+	</route>
+	<route src="host-20.simgrid.org" dst="host-30.simgrid.org">
+		<link_ctn id="link-20"/>
+		<link_ctn id="link-30"/>
+	</route>
+	<route src="host-20.simgrid.org" dst="host-31.simgrid.org">
+		<link_ctn id="link-20"/>
+		<link_ctn id="link-31"/>
+	</route>
+	<route src="host-21.simgrid.org" dst="host-22.simgrid.org">
+		<link_ctn id="link-21"/>
+		<link_ctn id="link-22"/>
+	</route>
+	<route src="host-21.simgrid.org" dst="host-23.simgrid.org">
+		<link_ctn id="link-21"/>
+		<link_ctn id="link-23"/>
+	</route>
+	<route src="host-21.simgrid.org" dst="host-24.simgrid.org">
+		<link_ctn id="link-21"/>
+		<link_ctn id="link-24"/>
+	</route>
+	<route src="host-21.simgrid.org" dst="host-25.simgrid.org">
+		<link_ctn id="link-21"/>
+		<link_ctn id="link-25"/>
+	</route>
+	<route src="host-21.simgrid.org" dst="host-26.simgrid.org">
+		<link_ctn id="link-21"/>
+		<link_ctn id="link-26"/>
+	</route>
+	<route src="host-21.simgrid.org" dst="host-27.simgrid.org">
+		<link_ctn id="link-21"/>
+		<link_ctn id="link-27"/>
+	</route>
+	<route src="host-21.simgrid.org" dst="host-28.simgrid.org">
+		<link_ctn id="link-21"/>
+		<link_ctn id="link-28"/>
+	</route>
+	<route src="host-21.simgrid.org" dst="host-29.simgrid.org">
+		<link_ctn id="link-21"/>
+		<link_ctn id="link-29"/>
+	</route>
+	<route src="host-21.simgrid.org" dst="host-30.simgrid.org">
+		<link_ctn id="link-21"/>
+		<link_ctn id="link-30"/>
+	</route>
+	<route src="host-21.simgrid.org" dst="host-31.simgrid.org">
+		<link_ctn id="link-21"/>
+		<link_ctn id="link-31"/>
+	</route>
+	<route src="host-22.simgrid.org" dst="host-23.simgrid.org">
+		<link_ctn id="link-22"/>
+		<link_ctn id="link-23"/>
+	</route>
+	<route src="host-22.simgrid.org" dst="host-24.simgrid.org">
+		<link_ctn id="link-22"/>
+		<link_ctn id="link-24"/>
+	</route>
+	<route src="host-22.simgrid.org" dst="host-25.simgrid.org">
+		<link_ctn id="link-22"/>
+		<link_ctn id="link-25"/>
+	</route>
+	<route src="host-22.simgrid.org" dst="host-26.simgrid.org">
+		<link_ctn id="link-22"/>
+		<link_ctn id="link-26"/>
+	</route>
+	<route src="host-22.simgrid.org" dst="host-27.simgrid.org">
+		<link_ctn id="link-22"/>
+		<link_ctn id="link-27"/>
+	</route>
+	<route src="host-22.simgrid.org" dst="host-28.simgrid.org">
+		<link_ctn id="link-22"/>
+		<link_ctn id="link-28"/>
+	</route>
+	<route src="host-22.simgrid.org" dst="host-29.simgrid.org">
+		<link_ctn id="link-22"/>
+		<link_ctn id="link-29"/>
+	</route>
+	<route src="host-22.simgrid.org" dst="host-30.simgrid.org">
+		<link_ctn id="link-22"/>
+		<link_ctn id="link-30"/>
+	</route>
+	<route src="host-22.simgrid.org" dst="host-31.simgrid.org">
+		<link_ctn id="link-22"/>
+		<link_ctn id="link-31"/>
+	</route>
+	<route src="host-23.simgrid.org" dst="host-24.simgrid.org">
+		<link_ctn id="link-23"/>
+		<link_ctn id="link-24"/>
+	</route>
+	<route src="host-23.simgrid.org" dst="host-25.simgrid.org">
+		<link_ctn id="link-23"/>
+		<link_ctn id="link-25"/>
+	</route>
+	<route src="host-23.simgrid.org" dst="host-26.simgrid.org">
+		<link_ctn id="link-23"/>
+		<link_ctn id="link-26"/>
+	</route>
+	<route src="host-23.simgrid.org" dst="host-27.simgrid.org">
+		<link_ctn id="link-23"/>
+		<link_ctn id="link-27"/>
+	</route>
+	<route src="host-23.simgrid.org" dst="host-28.simgrid.org">
+		<link_ctn id="link-23"/>
+		<link_ctn id="link-28"/>
+	</route>
+	<route src="host-23.simgrid.org" dst="host-29.simgrid.org">
+		<link_ctn id="link-23"/>
+		<link_ctn id="link-29"/>
+	</route>
+	<route src="host-23.simgrid.org" dst="host-30.simgrid.org">
+		<link_ctn id="link-23"/>
+		<link_ctn id="link-30"/>
+	</route>
+	<route src="host-23.simgrid.org" dst="host-31.simgrid.org">
+		<link_ctn id="link-23"/>
+		<link_ctn id="link-31"/>
+	</route>
+	<route src="host-24.simgrid.org" dst="host-25.simgrid.org">
+		<link_ctn id="link-24"/>
+		<link_ctn id="link-25"/>
+	</route>
+	<route src="host-24.simgrid.org" dst="host-26.simgrid.org">
+		<link_ctn id="link-24"/>
+		<link_ctn id="link-26"/>
+	</route>
+	<route src="host-24.simgrid.org" dst="host-27.simgrid.org">
+		<link_ctn id="link-24"/>
+		<link_ctn id="link-27"/>
+	</route>
+	<route src="host-24.simgrid.org" dst="host-28.simgrid.org">
+		<link_ctn id="link-24"/>
+		<link_ctn id="link-28"/>
+	</route>
+	<route src="host-24.simgrid.org" dst="host-29.simgrid.org">
+		<link_ctn id="link-24"/>
+		<link_ctn id="link-29"/>
+	</route>
+	<route src="host-24.simgrid.org" dst="host-30.simgrid.org">
+		<link_ctn id="link-24"/>
+		<link_ctn id="link-30"/>
+	</route>
+	<route src="host-24.simgrid.org" dst="host-31.simgrid.org">
+		<link_ctn id="link-24"/>
+		<link_ctn id="link-31"/>
+	</route>
+	<route src="host-25.simgrid.org" dst="host-26.simgrid.org">
+		<link_ctn id="link-25"/>
+		<link_ctn id="link-26"/>
+	</route>
+	<route src="host-25.simgrid.org" dst="host-27.simgrid.org">
+		<link_ctn id="link-25"/>
+		<link_ctn id="link-27"/>
+	</route>
+	<route src="host-25.simgrid.org" dst="host-28.simgrid.org">
+		<link_ctn id="link-25"/>
+		<link_ctn id="link-28"/>
+	</route>
+	<route src="host-25.simgrid.org" dst="host-29.simgrid.org">
+		<link_ctn id="link-25"/>
+		<link_ctn id="link-29"/>
+	</route>
+	<route src="host-25.simgrid.org" dst="host-30.simgrid.org">
+		<link_ctn id="link-25"/>
+		<link_ctn id="link-30"/>
+	</route>
+	<route src="host-25.simgrid.org" dst="host-31.simgrid.org">
+		<link_ctn id="link-25"/>
+		<link_ctn id="link-31"/>
+	</route>
+	<route src="host-26.simgrid.org" dst="host-27.simgrid.org">
+		<link_ctn id="link-26"/>
+		<link_ctn id="link-27"/>
+	</route>
+	<route src="host-26.simgrid.org" dst="host-28.simgrid.org">
+		<link_ctn id="link-26"/>
+		<link_ctn id="link-28"/>
+	</route>
+	<route src="host-26.simgrid.org" dst="host-29.simgrid.org">
+		<link_ctn id="link-26"/>
+		<link_ctn id="link-29"/>
+	</route>
+	<route src="host-26.simgrid.org" dst="host-30.simgrid.org">
+		<link_ctn id="link-26"/>
+		<link_ctn id="link-30"/>
+	</route>
+	<route src="host-26.simgrid.org" dst="host-31.simgrid.org">
+		<link_ctn id="link-26"/>
+		<link_ctn id="link-31"/>
+	</route>
+	<route src="host-27.simgrid.org" dst="host-28.simgrid.org">
+		<link_ctn id="link-27"/>
+		<link_ctn id="link-28"/>
+	</route>
+	<route src="host-27.simgrid.org" dst="host-29.simgrid.org">
+		<link_ctn id="link-27"/>
+		<link_ctn id="link-29"/>
+	</route>
+	<route src="host-27.simgrid.org" dst="host-30.simgrid.org">
+		<link_ctn id="link-27"/>
+		<link_ctn id="link-30"/>
+	</route>
+	<route src="host-27.simgrid.org" dst="host-31.simgrid.org">
+		<link_ctn id="link-27"/>
+		<link_ctn id="link-31"/>
+	</route>
+	<route src="host-28.simgrid.org" dst="host-29.simgrid.org">
+		<link_ctn id="link-28"/>
+		<link_ctn id="link-29"/>
+	</route>
+	<route src="host-28.simgrid.org" dst="host-30.simgrid.org">
+		<link_ctn id="link-28"/>
+		<link_ctn id="link-30"/>
+	</route>
+	<route src="host-28.simgrid.org" dst="host-31.simgrid.org">
+		<link_ctn id="link-28"/>
+		<link_ctn id="link-31"/>
+	</route>
+	<route src="host-29.simgrid.org" dst="host-30.simgrid.org">
+		<link_ctn id="link-29"/>
+		<link_ctn id="link-30"/>
+	</route>
+	<route src="host-29.simgrid.org" dst="host-31.simgrid.org">
+		<link_ctn id="link-29"/>
+		<link_ctn id="link-31"/>
+	</route>
+	<route src="host-30.simgrid.org" dst="host-31.simgrid.org">
+		<link_ctn id="link-30"/>
+		<link_ctn id="link-31"/>
+	</route>
+</zone>
+</platform>
